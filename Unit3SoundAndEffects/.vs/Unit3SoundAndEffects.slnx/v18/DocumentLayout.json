@@ -22,22 +22,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Spawn Manager.cs",
-              "DocumentMoniker": "C:\\Users\\bussiewaynickm_rover\\Documents\\Github\\Unit3SoundAndEffects\\Unit3SoundAndEffects\\Assets\\Scripts\\Spawn Manager.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Spawn Manager.cs",
-              "ToolTip": "C:\\Users\\bussiewaynickm_rover\\Documents\\Github\\Unit3SoundAndEffects\\Unit3SoundAndEffects\\Assets\\Scripts\\Spawn Manager.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Spawn Manager.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABRAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T19:15:51.251Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
@@ -49,7 +35,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-15T19:08:42.122Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -64,6 +49,20 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T18:32:03.6Z",
               "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Spawn Manager.cs",
+              "DocumentMoniker": "C:\\Users\\bussiewaynickm_rover\\Documents\\Github\\Unit3SoundAndEffects\\Unit3SoundAndEffects\\Assets\\Scripts\\Spawn Manager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Spawn Manager.cs",
+              "ToolTip": "C:\\Users\\bussiewaynickm_rover\\Documents\\Github\\Unit3SoundAndEffects\\Unit3SoundAndEffects\\Assets\\Scripts\\Spawn Manager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Spawn Manager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T18:53:40.944Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         }

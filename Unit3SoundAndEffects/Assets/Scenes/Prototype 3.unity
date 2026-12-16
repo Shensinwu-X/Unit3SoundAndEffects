@@ -449,6 +449,11 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!1 &733564977 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7794418497650721640, guid: 56c0b153a9df51341bc6509d3186048f, type: 3}
+  m_PrefabInstance: {fileID: 7156062649341456488}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &835818919
 GameObject:
   m_ObjectHideFlags: 0
@@ -714,7 +719,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 643e511498565734fbee78775e6e8450, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Spa
-  obstaclePrefab: {fileID: 0}
+  obstaclePrefab: {fileID: 733564977}
 --- !u!1 &2014335011
 GameObject:
   m_ObjectHideFlags: 0
@@ -837,11 +842,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3453033238630839690, guid: 56c0b153a9df51341bc6509d3186048f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 3.78
+      value: 21.15
       objectReference: {fileID: 0}
     - target: {fileID: 3453033238630839690, guid: 56c0b153a9df51341bc6509d3186048f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.13
+      value: 0.23
       objectReference: {fileID: 0}
     - target: {fileID: 3453033238630839690, guid: 56c0b153a9df51341bc6509d3186048f, type: 3}
       propertyPath: m_LocalPosition.z
@@ -874,6 +879,18 @@ PrefabInstance:
     - target: {fileID: 3453033238630839690, guid: 56c0b153a9df51341bc6509d3186048f, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3754438932241487993, guid: 56c0b153a9df51341bc6509d3186048f, type: 3}
+      propertyPath: m_Size.y
+      value: 1.46
+      objectReference: {fileID: 0}
+    - target: {fileID: 3754438932241487993, guid: 56c0b153a9df51341bc6509d3186048f, type: 3}
+      propertyPath: m_Center.y
+      value: 1.27
+      objectReference: {fileID: 0}
+    - target: {fileID: 3754438932241487993, guid: 56c0b153a9df51341bc6509d3186048f, type: 3}
+      propertyPath: m_Center.z
+      value: -0.04
       objectReference: {fileID: 0}
     - target: {fileID: 7794418497650721640, guid: 56c0b153a9df51341bc6509d3186048f, type: 3}
       propertyPath: m_Name
