@@ -2,10 +2,10 @@ using System;
 using UnityEngine;
 using static UnityEditor.PlayerSettings;
 
-public class Spa : MonoBehaviour
+public class SpawnManager : MonoBehaviour
 {
     public GameObject obstaclePrefab;
-    private Vector3 spawnPos = new Vector3(25, 0, 0);
+    private Vector3 spawnPos = new Vector3(25, 1, 0);
     private float startDelay = 2;
     private float repeatRate = 2;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
